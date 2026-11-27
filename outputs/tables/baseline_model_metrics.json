@@ -1,0 +1,130 @@
+{
+  "trend_only": {
+    "features": [
+      "time_index"
+    ],
+    "folds": [
+      {
+        "train_years": [
+          1987,
+          2002
+        ],
+        "test_years": [
+          2003,
+          2005
+        ],
+        "mae_kg_ha": 210.9049740484429,
+        "rmse_kg_ha": 251.24207108795494,
+        "r2": -1.4018636621812615
+      },
+      {
+        "train_years": [
+          1987,
+          2005
+        ],
+        "test_years": [
+          2006,
+          2008
+        ],
+        "mae_kg_ha": 109.7892105263157,
+        "rmse_kg_ha": 148.50452149132582,
+        "r2": -0.5176346963719476
+      },
+      {
+        "train_years": [
+          1987,
+          2008
+        ],
+        "test_years": [
+          2009,
+          2011
+        ],
+        "mae_kg_ha": 90.76556682133241,
+        "rmse_kg_ha": 111.75993018832972,
+        "r2": 0.1548946144726725
+      },
+      {
+        "train_years": [
+          1987,
+          2011
+        ],
+        "test_years": [
+          2012,
+          2014
+        ],
+        "mae_kg_ha": 215.53684418145954,
+        "rmse_kg_ha": 217.76311657159056,
+        "r2": -0.4649203826852293
+      }
+    ],
+    "mean_mae_kg_ha": 156.74914889438764,
+    "mean_rmse_kg_ha": 182.31740983480026,
+    "note": "Small-sample time-series baseline; not causal; fold metrics are uncertain."
+  },
+  "climate_plus_trend": {
+    "features": [
+      "time_index",
+      "rain_mm",
+      "tmean_c",
+      "hot_days_30c",
+      "heavy_rain_days_50mm"
+    ],
+    "folds": [
+      {
+        "train_years": [
+          1987,
+          2002
+        ],
+        "test_years": [
+          2003,
+          2005
+        ],
+        "mae_kg_ha": 151.03255097131614,
+        "rmse_kg_ha": 153.22758549392614,
+        "r2": 0.1066172995497916
+      },
+      {
+        "train_years": [
+          1987,
+          2005
+        ],
+        "test_years": [
+          2006,
+          2008
+        ],
+        "mae_kg_ha": 169.25983101833626,
+        "rmse_kg_ha": 193.80475976430768,
+        "r2": -1.5847394495175946
+      },
+      {
+        "train_years": [
+          1987,
+          2008
+        ],
+        "test_years": [
+          2009,
+          2011
+        ],
+        "mae_kg_ha": 150.53494272785647,
+        "rmse_kg_ha": 221.7827083321902,
+        "r2": -2.3280817904346254
+      },
+      {
+        "train_years": [
+          1987,
+          2011
+        ],
+        "test_years": [
+          2012,
+          2014
+        ],
+        "mae_kg_ha": 240.22007007617853,
+        "rmse_kg_ha": 290.1260809282992,
+        "r2": -1.600272829199508
+      }
+    ],
+    "mean_mae_kg_ha": 177.76184869842186,
+    "mean_rmse_kg_ha": 214.7352836296808,
+    "note": "Small-sample time-series baseline; not causal; fold metrics are uncertain."
+  }
+}

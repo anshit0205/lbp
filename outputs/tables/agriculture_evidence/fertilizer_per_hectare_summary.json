@@ -1,0 +1,12 @@
+{
+  "state": "Uttar Pradesh",
+  "first_year": "1990-91",
+  "first_value_kg_ha": 88.7,
+  "last_verified_year": "2018-19",
+  "last_verified_value_kg_ha": 170.1,
+  "percent_change": 91.77001127395714,
+  "missing_years": [
+    "2019-20"
+  ],
+  "caution": "Aggregate all-crop fertilizer use per hectare; not rice-specific or causal evidence."
+}

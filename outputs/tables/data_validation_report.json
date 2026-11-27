@@ -1,0 +1,25 @@
+{
+  "yield_rows": 39,
+  "climate_rows": 28,
+  "merged_rows": 28,
+  "yield_year_range": [
+    1987,
+    2025
+  ],
+  "climate_year_range": [
+    1987,
+    2014
+  ],
+  "merged_year_range": [
+    1987,
+    2014
+  ],
+  "missing_climate_values": {
+    "rain_mm": 0,
+    "tmean_c": 0,
+    "hot_days_30c": 0,
+    "heavy_rain_days_50mm": 0
+  },
+  "yield_duplicate_years": 0,
+  "climate_duplicate_years": 0
+}

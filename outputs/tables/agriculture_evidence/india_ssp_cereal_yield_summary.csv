@@ -1,0 +1,5 @@
+model,scenario,region,variable,unit,first_year,first_value,last_year,last_value,absolute_change,percent_change,n_observed_years,interpretation
+REMIND-MAgPIE 3.5-4.11,Medium - SSP3,India,Yield|Cropland|Cereals,t DM/ha/yr,2020,3.728,2100,9.2661,5.5381,148.5541845493562,13,India aggregate cereal yield proxy only; not UP rice yield.
+WITCH 6.0,High - SSP5,India,Yield|Cropland|Cereals,t DM/ha/yr,2020,3.212759804156671,2100,6.958301348094628,3.745541543937957,116.58330445656016,17,India aggregate cereal yield proxy only; not UP rice yield.
+WITCH 6.0,Low - SSP2,India,Yield|Cropland|Cereals,t DM/ha/yr,2020,3.212759804156671,2100,6.082924514957385,2.8701647108007142,89.33642369053835,17,India aggregate cereal yield proxy only; not UP rice yield.
+WITCH 6.0,Medium - SSP2,India,Yield|Cropland|Cereals,t DM/ha/yr,2020,3.212759804156671,2100,6.246498727036332,3.033738922879661,94.42781620196466,17,India aggregate cereal yield proxy only; not UP rice yield.

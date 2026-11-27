@@ -1,0 +1,42 @@
+{
+  "holdout_years": [
+    2015,
+    2025
+  ],
+  "n_years": 11,
+  "metrics": {
+    "trend_only_kg_ha": {
+      "mae_kg_ha": 245.73042296585692,
+      "rmse_kg_ha": 267.4180706314983,
+      "mean_error_obs_minus_pred_kg_ha": 199.00940953616328,
+      "mape_pct": 9.165559147950148
+    },
+    "climate_informed_ssp245_kg_ha": {
+      "mae_kg_ha": 326.7340380734597,
+      "rmse_kg_ha": 364.8535734878303,
+      "mean_error_obs_minus_pred_kg_ha": 303.6445271784953,
+      "mape_pct": 12.051890930488646
+    },
+    "climate_informed_ssp585_kg_ha": {
+      "mae_kg_ha": 343.2425762299445,
+      "rmse_kg_ha": 380.7919283218304,
+      "mean_error_obs_minus_pred_kg_ha": 321.0317928006431,
+      "mape_pct": 12.692437267974793
+    },
+    "naive_last_obs_2014_kg_ha": {
+      "mae_kg_ha": 535.3636363636364,
+      "rmse_kg_ha": 584.2629389394657,
+      "mean_error_obs_minus_pred_kg_ha": 535.3636363636364,
+      "mape_pct": 19.82109877445369
+    },
+    "naive_mean_2012_2014_kg_ha": {
+      "mae_kg_ha": 329.7575757575757,
+      "rmse_kg_ha": 365.68701084259175,
+      "mean_error_obs_minus_pred_kg_ha": 281.0303030303029,
+      "mape_pct": 12.220644760203529
+    }
+  },
+  "full_sample_trend_slope_kg_ha_per_year_1987_2025": 28.86012145749005,
+  "overlap_trend_slope_kg_ha_per_year_1987_2014": 22.18992884510117,
+  "note": "Fitted models are NOT refitted. Both under-predict observed 2015-2025 yields (positive obs-minus-pred error), and the climate-informed model is worse than trend-only again. Climate inputs for 2015-2025 are CMIP6 scenario medians, not observed weather."
+}

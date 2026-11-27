@@ -1,0 +1,21 @@
+{
+  "base_level_2023_2025_kg_ha": 2804.3333333333335,
+  "iam_rebase_year": 2024,
+  "eta_range": [
+    0.5,
+    0.75,
+    1.0
+  ],
+  "pairing": {
+    "ssp245": "WITCH 6.0 / Medium - SSP2",
+    "ssp585": "WITCH 6.0 / High - SSP5"
+  },
+  "max_fertilizer_sensitivity_uplift_pct": 0.7516883434338428,
+  "warnings": [
+    "India aggregate cereal yield (t DM/ha) is a proxy for UP rice; eta not estimable.",
+    "IAM pathways may already embed climate, technology, input and trade effects; no extra multipliers applied.",
+    "Climate ratio comes from a model that failed expanding-window and 2015-2025 hold-out tests.",
+    "REMIND-MAgPIE SSP3 series in the project has no matching RCP pairing here and is not used.",
+    "IAM data are 5-year points; annual values are log-linear interpolations."
+  ]
+}

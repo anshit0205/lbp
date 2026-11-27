@@ -1,0 +1,113 @@
+{
+  "historical_rows": 28,
+  "historical_year_min": 1987,
+  "historical_year_max": 2014,
+  "climate_ensemble_rows": 172,
+  "climate_models_per_scenario_year": 5,
+  "scenarios": [
+    "ssp245",
+    "ssp585"
+  ],
+  "projection_year_min": 2015,
+  "projection_year_max": 2100,
+  "duplicate_scenario_year_rows": 0,
+  "missing_climate_median_values": 0,
+  "negative_climate_yield_predictions": 0,
+  "validation_metrics": {
+    "trend_only": {
+      "features": [
+        "time_index"
+      ],
+      "folds": [
+        {
+          "train_start_year": 1987,
+          "train_end_year": 2002,
+          "test_start_year": 2003,
+          "test_end_year": 2005,
+          "mae_kg_ha": 210.9049740484429,
+          "rmse_kg_ha": 251.24207108795494
+        },
+        {
+          "train_start_year": 1987,
+          "train_end_year": 2005,
+          "test_start_year": 2006,
+          "test_end_year": 2008,
+          "mae_kg_ha": 109.78921052631586,
+          "rmse_kg_ha": 148.50452149132616
+        },
+        {
+          "train_start_year": 1987,
+          "train_end_year": 2008,
+          "test_start_year": 2009,
+          "test_end_year": 2011,
+          "mae_kg_ha": 90.76556682133241,
+          "rmse_kg_ha": 111.75993018832972
+        },
+        {
+          "train_start_year": 1987,
+          "train_end_year": 2011,
+          "test_start_year": 2012,
+          "test_end_year": 2014,
+          "mae_kg_ha": 215.53684418145954,
+          "rmse_kg_ha": 217.76311657159056
+        }
+      ],
+      "mean_mae_kg_ha": 156.74914889438767,
+      "mean_rmse_kg_ha": 182.31740983480034
+    },
+    "climate_plus_trend": {
+      "features": [
+        "time_index",
+        "rain_mm",
+        "tmean_c",
+        "hot_days_30c",
+        "heavy_rain_days_50mm"
+      ],
+      "folds": [
+        {
+          "train_start_year": 1987,
+          "train_end_year": 2002,
+          "test_start_year": 2003,
+          "test_end_year": 2005,
+          "mae_kg_ha": 151.03255097131628,
+          "rmse_kg_ha": 153.22758549392628
+        },
+        {
+          "train_start_year": 1987,
+          "train_end_year": 2005,
+          "test_start_year": 2006,
+          "test_end_year": 2008,
+          "mae_kg_ha": 169.25983101833626,
+          "rmse_kg_ha": 193.80475976430768
+        },
+        {
+          "train_start_year": 1987,
+          "train_end_year": 2008,
+          "test_start_year": 2009,
+          "test_end_year": 2011,
+          "mae_kg_ha": 150.53494272785647,
+          "rmse_kg_ha": 221.7827083321902
+        },
+        {
+          "train_start_year": 1987,
+          "train_end_year": 2011,
+          "test_start_year": 2012,
+          "test_end_year": 2014,
+          "mae_kg_ha": 240.2200700761786,
+          "rmse_kg_ha": 290.1260809282994
+        }
+      ],
+      "mean_mae_kg_ha": 177.7618486984219,
+      "mean_rmse_kg_ha": 214.73528362968088
+    }
+  },
+  "limitations": [
+    "Only 28 annual observations overlap between historical yield and climate data.",
+    "The climate-informed model underperformed trend-only validation in earlier runs; metrics are recomputed here.",
+    "Future yields are conditional statistical scenarios, not reliable point forecasts or causal estimates.",
+    "Climate p10/p90 are marginal spreads across five selected models, not formal confidence intervals.",
+    "The central yield pathway uses marginal ensemble medians for climate variables; those medians need not correspond to one physically realized model member.",
+    "Fertilizer series is aggregate agriculture-wide and is not used as a causal rice-yield predictor.",
+    "India cereal-yield IAM scenarios are contextual productivity benchmarks, not rice-specific projections."
+  ]
+}

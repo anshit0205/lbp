@@ -1,0 +1,34 @@
+{
+  "fertilizer_per_hectare": {
+    "rows": 30,
+    "observed_values": 29,
+    "missing_values": 1,
+    "missing_years": [
+      "2019-20"
+    ],
+    "year_label_correction": "170.1 kg/ha assigned to 2018-19; 2019-20 left missing.",
+    "flag": "Verify the sharp 2012-13 to 2013-14 change against the original table before modelling."
+  },
+  "fertilizer_total_consumption": {
+    "rows": 3,
+    "years": [
+      "2022-23",
+      "2023-24",
+      "2024-25"
+    ],
+    "unit": "thousand tonnes",
+    "separate_from_per_hectare": true
+  },
+  "ssp_cereal_yield": {
+    "rows": 64,
+    "series": 4,
+    "regions": [
+      "India"
+    ],
+    "variables": [
+      "Yield|Cropland|Cereals"
+    ],
+    "warning": "India aggregate cereal yield, not rice-specific; prerelease explorer output should be independently verified before publication."
+  },
+  "policy": "No imputation of missing fertilizer observations; do not convert cereal yield to rice yield without an explicit validated transfer model."
+}
